@@ -4,4 +4,4 @@ The PDF explains how seven LED segments form the digits 0–9. Compare the segme
 
 [Open the project report](Seven_Segment_Display_Project.pdf) · PDF
 
-[Related counter project](https://github.com/vaishnavikm12/Basic-Electronics-Projects-7-Segment-Display-Counter)
+[Related counter project](https://github.com/vaishnavikm12/seven-segment-display-counter)
